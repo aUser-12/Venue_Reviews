@@ -1,3 +1,2 @@
-A simple app where thou shalt review sports venues 
-
-made in django bcuz i hate javascript 
+A simple app where thou shalt [coment on] [product]
+for now is reviewing venues but
